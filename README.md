@@ -53,3 +53,6 @@ The resulting data frame has most of the information most people are looking for
 full_opp_data <- fetch_opps(the_opps$opportunity_id)
 ```
 This will return a lot of data, so be careful. The function will request the information at a rate of up to one NOFO per second and return a list of the requested NOFOs. The resulting object for each NOFO is a very deeply nested list that I have not yet attempted to wrangle in any meaningful way. You should be able to get to most of it using the `$` syntax, though, so this might be good enough.
+
+## Note
+I have not yet fully tested all of the arguments to the `create_query()` function to see if they will actually retrieve valid results, so caveat emptor. I plan to do this testing over the coming days and weeks and I will post updates to the .r file as I find bugs. But if you find any before I get to them, please let me know so I can fix the crazy JSON request format accordingly.
